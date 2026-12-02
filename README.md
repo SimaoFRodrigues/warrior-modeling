@@ -8,12 +8,6 @@
 
 A humanoid warrior developed in Blender, exploring the artistic and technical stages of a 3D character production pipeline — from initial geometry and digital sculpting to texture creation, skeletal rigging and character animation.
 
-<!--
-<p align="center">
-  <img src="assets/preview/warrior-final.png" width="850" alt="Warrior final character render">
-</p>
--->
-
 ## Overview
 
 Warrior is an individual academic project developed for the **Virtual Environment Modeling (MAV)** course, as part of the Bachelor's Degree in Informatics and Multimedia Engineering at the Lisbon School of Engineering (ISEL).
@@ -45,10 +39,6 @@ This stage focuses on building the underlying humanoid geometry before introduci
 - Mesh structure and symmetry
 - Character accessories and equipment
 
-<!--
-<img src="assets/preview/base-mesh.png" width="800" alt="Warrior base mesh">
--->
-
 ### 02 — High-Poly Sculpting
 
 The base geometry is refined through digital sculpting to introduce greater definition, volume and surface complexity.
@@ -60,10 +50,6 @@ The high-resolution model serves as the foundation for transferring fine surface
 - Surface refinement
 - Anatomical and equipment detailing
 
-<!--
-<img src="assets/preview/high-poly.png" width="800" alt="High-poly warrior sculpt">
--->
-
 ### 03 — Retopology
 
 The detailed character is represented through a lower-density polygonal mesh, balancing visual fidelity with geometric efficiency.
@@ -74,10 +60,6 @@ This stage is particularly important for character deformation, animation and po
 - Mesh optimization
 - Edge flow and topology
 - Geometry preparation for rigging
-
-<!--
-<img src="assets/preview/retopology.png" width="800" alt="Warrior retopology and wireframe">
--->
 
 ### 04 — UV Mapping & Texturing
 
@@ -99,13 +81,6 @@ The repository includes six texture maps:
 | `SKIN_NM.png` | `PROPS_NM.png` |
 | `SKIN_AO.png` | `PROPS_AO.png` |
 
-<!--
-<p align="center">
-  <img src="assets/preview/uv-layout.png" width="48%" alt="UV layout">
-  <img src="assets/preview/textured-character.png" width="48%" alt="Textured character">
-</p>
--->
-
 ### 05 — Rigging & Skinning
 
 A skeletal structure provides the foundation for posing and animating the humanoid character.
@@ -121,10 +96,6 @@ Technical concepts explored include:
 - Skinning and vertex groups
 - Weight painting and mesh deformation
 - Character posing
-
-<!--
-<img src="assets/preview/rigging.png" width="800" alt="Warrior character rig and animation controls">
--->
 
 ### 06 — Character Animation
 
@@ -142,13 +113,44 @@ The workflow introduces pose creation, keyframe interpolation, animation timing 
 
 The animation directory also includes a video demonstration of the project.
 
-<!--
+## Screenshots
+
+The following screenshots are shown in the order they were created.
+
 <p align="center">
-  <img src="assets/preview/idle.gif" width="32%" alt="Idle animation">
-  <img src="assets/preview/walk.gif" width="32%" alt="Walk animation">
-  <img src="assets/preview/run.gif" width="32%" alt="Run animation">
+  <img src="screenshots/ps-basemesh.png" width="800" alt="Initial low-poly warrior base mesh in Blender">
+  <br><em>02 Dec 2026, 11:46:39 UTC — Initial low-poly base mesh.</em>
 </p>
--->
+
+<p align="center">
+  <img src="screenshots/ps-retropology.png" width="800" alt="Low-poly warrior retopology in Blender">
+  <br><em>02 Dec 2026, 11:48:49 UTC — Retopologized character mesh.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/ps-highploymesh-torso.png" width="800" alt="Detailed close-up of the high-poly warrior torso sculpt">
+  <br><em>02 Dec 2026, 11:49:42 UTC — High-poly sculpt, torso detail.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/ps-highploymesh-back.png" width="800" alt="High-poly sculpt showing the warrior from behind">
+  <br><em>02 Dec 2026, 11:50:15 UTC — High-poly sculpt, back view.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/ps-highploymesh-normal.png" width="800" alt="High-poly warrior sculpt viewed from the front">
+  <br><em>02 Dec 2026, 11:50:50 UTC — High-poly sculpt, front view.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/Maps.png" width="800" alt="Blender material nodes and UV texture layout for the warrior">
+  <br><em>02 Dec 2026, 11:52:07 UTC — Material setup and UV texture map.</em>
+</p>
+
+<p align="center">
+  <img src="screenshots/rigging.png" width="800" alt="Warrior character with the Rigify control rig visible">
+  <br><em>02 Dec 2026, 11:52:46 UTC — Character rig and control rig.</em>
+</p>
 
 ## Repository Structure
 
@@ -176,6 +178,15 @@ warrior-modeling/
 │   ├── Rigging.blend
 │   ├── Animating.blend
 │   └── VD89.avi
+│
+├── screenshots/
+│   ├── ps-basemesh.png
+│   ├── ps-retropology.png
+│   ├── ps-highploymesh-torso.png
+│   ├── ps-highploymesh-back.png
+│   ├── ps-highploymesh-normal.png
+│   ├── Maps.png
+│   └── rigging.png
 │
 ├── .gitattributes
 └── README.md
