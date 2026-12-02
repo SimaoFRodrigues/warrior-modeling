@@ -39,6 +39,16 @@ This stage focuses on building the underlying humanoid geometry before introduci
 - Mesh structure and symmetry
 - Character accessories and equipment
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/front-view-lowpoly.png" width="700" alt="Warrior base mesh — front orthographic view" />
+      <br />
+      Base Mesh — Front Orthographic View
+    </td>
+  </tr>
+</table>
+
 ### 02 — High-Poly Sculpting
 
 The base geometry is refined through digital sculpting to introduce greater definition, volume and surface complexity.
@@ -50,6 +60,33 @@ The high-resolution model serves as the foundation for transferring fine surface
 - Surface refinement
 - Anatomical and equipment detailing
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/front-view-highply.png" width="700" alt="High-poly warrior sculpt — front orthographic view" />
+      <br />
+      High-Poly Sculpt — Front Orthographic View
+    </td>
+  </tr>
+</table>
+
+Close-up views highlighting anatomical musculature, forearm vascularity, facial sculpting and cloth folds:
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/highpoly-details1.png" width="420" alt="High-poly sculpt close-up of torso, face and forearm vascularity" />
+      <br />
+      Torso, Facial &amp; Forearm Detail
+    </td>
+    <td align="center">
+      <img src="screenshots/highpoly-details2.png" width="420" alt="High-poly sculpt back view showing back anatomy and cloth folds" />
+      <br />
+      Back Anatomy &amp; Cloth Detail
+    </td>
+  </tr>
+</table>
+
 ### 03 — Retopology
 
 The detailed character is represented through a lower-density polygonal mesh, balancing visual fidelity with geometric efficiency.
@@ -60,6 +97,16 @@ This stage is particularly important for character deformation, animation and po
 - Mesh optimization
 - Edge flow and topology
 - Geometry preparation for rigging
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/front-view-retropology.png" width="700" alt="Retopologized low-poly warrior mesh — front orthographic view" />
+      <br />
+      Retopology — Optimized Low-Poly Mesh
+    </td>
+  </tr>
+</table>
 
 ### 04 — UV Mapping & Texturing
 
@@ -81,6 +128,16 @@ The repository includes six texture maps:
 | `SKIN_NM.png` | `PROPS_NM.png` |
 | `SKIN_AO.png` | `PROPS_AO.png` |
 
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/Maps.png" width="700" alt="Blender shader node setup and UV texture layout" />
+      <br />
+      Shader Node Setup &amp; UV Texture Layout
+    </td>
+  </tr>
+</table>
+
 ### 05 — Rigging & Skinning
 
 A skeletal structure provides the foundation for posing and animating the humanoid character.
@@ -96,6 +153,16 @@ Technical concepts explored include:
 - Skinning and vertex groups
 - Weight painting and mesh deformation
 - Character posing
+
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/rigging.png" width="600" alt="Warrior character with Rigify armature and control rig" />
+      <br />
+      Rigify Armature &amp; Control Rig
+    </td>
+  </tr>
+</table>
 
 ### 06 — Character Animation
 
@@ -113,44 +180,15 @@ The workflow introduces pose creation, keyframe interpolation, animation timing 
 
 The animation directory also includes a video demonstration of the project.
 
-## Screenshots
-
-The following screenshots are shown in the order they were created.
-
-<p align="center">
-  <img src="screenshots/ps-basemesh.png" width="800" alt="Initial low-poly warrior base mesh in Blender">
-  <br><em>02 Dec 2026, 11:46:39 UTC — Initial low-poly base mesh.</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/ps-retropology.png" width="800" alt="Low-poly warrior retopology in Blender">
-  <br><em>02 Dec 2026, 11:48:49 UTC — Retopologized character mesh.</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/ps-highploymesh-torso.png" width="800" alt="Detailed close-up of the high-poly warrior torso sculpt">
-  <br><em>02 Dec 2026, 11:49:42 UTC — High-poly sculpt, torso detail.</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/ps-highploymesh-back.png" width="800" alt="High-poly sculpt showing the warrior from behind">
-  <br><em>02 Dec 2026, 11:50:15 UTC — High-poly sculpt, back view.</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/ps-highploymesh-normal.png" width="800" alt="High-poly warrior sculpt viewed from the front">
-  <br><em>02 Dec 2026, 11:50:50 UTC — High-poly sculpt, front view.</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/Maps.png" width="800" alt="Blender material nodes and UV texture layout for the warrior">
-  <br><em>02 Dec 2026, 11:52:07 UTC — Material setup and UV texture map.</em>
-</p>
-
-<p align="center">
-  <img src="screenshots/rigging.png" width="800" alt="Warrior character with the Rigify control rig visible">
-  <br><em>02 Dec 2026, 11:52:46 UTC — Character rig and control rig.</em>
-</p>
+<table>
+  <tr>
+    <td align="center">
+      <img src="screenshots/animation.gif" width="700" alt="Warrior character locomotion animation in Blender" />
+      <br />
+      Character Locomotion Animation
+    </td>
+  </tr>
+</table>
 
 ## Repository Structure
 
@@ -180,13 +218,16 @@ warrior-modeling/
 │   └── VD89.avi
 │
 ├── screenshots/
-│   ├── ps-basemesh.png
-│   ├── ps-retropology.png
-│   ├── ps-highploymesh-torso.png
-│   ├── ps-highploymesh-back.png
-│   ├── ps-highploymesh-normal.png
+│   ├── front-view-lowpoly.png
+│   ├── front-view-highply.png
+│   ├── highpoly-details1.png
+│   ├── highpoly-details2.png
+│   ├── front-view-retropology.png
 │   ├── Maps.png
-│   └── rigging.png
+│   ├── rigging.png
+│   ├── animation.avi
+│   ├── animation.gif
+│   └── animation.mp4
 │
 ├── .gitattributes
 └── README.md
